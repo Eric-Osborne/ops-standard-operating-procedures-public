@@ -7,7 +7,7 @@
 ![Changed](https://img.shields.io/badge/Changed-2026--12--23-322a94?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
-Set aside by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here is agreed, and nothing here speaks for Eric Osborne, for any church or for any publisher.
+Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before he was asked. One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher.
 
 A **procedure** says how an approved thing is done, step by step, so a person or their helper can do it without the
 author in the room. This repository holds only the procedures an owner has chosen to show visitors, copied here by a
