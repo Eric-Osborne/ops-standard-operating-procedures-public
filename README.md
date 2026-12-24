@@ -1,6 +1,9 @@
+> [!IMPORTANT]
+> **Unofficial. This is not Eric Osborne's own account.** It was made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. One word from him changes this home, hands it over or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+
 <img src="banner/banner.svg" alt="Eric-Osborne, procedures, the public copy: a road of six numbered stops in indigo, lit one at a time." width="100%">
 
-# <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> Eric-Osborne · procedures, the public copy
+# <img src="assets/icons/scroll-text.svg" width="32" height="32" alt=""> Procedures of a home set up for Eric Osborne by a friend
 
 ![Kind](https://img.shields.io/badge/Kind-public_copy-4444b0?style=flat-square)
 ![Edits](https://img.shields.io/badge/Pages-arrive_by_sync_only-171642?style=flat-square)
@@ -28,7 +31,7 @@ flowchart LR
 
 | This repository holds | Written by |
 | --- | --- |
-| this `README.md`, `banner/`, `LICENSE`, `LICENSE-CONTENT` | the first commit; the automatic copy never touches them |
+| this `README.md`, `UNOFFICIAL.md`, `AGENTS.md`, `banner/`, `LICENSE`, `LICENSE-CONTENT` | the first commit; the automatic copy never touches them |
 | every other file (the procedures, their PDFs, `assets/icons/`) | the automatic copy only; never edited here |
 
 <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> Once they are here, start with **SOP-COM-001** (*New to GitHub: your first hour*) and **SOP-OPS-001** (*How a change
