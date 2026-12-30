@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Unofficial. This is not Eric Osborne's own account.** It is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. It is his to keep, or gone, on one word from him. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+> **Unofficial. This is not Eric Osborne's own account.** It is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. Eric Osborne has not been asked about it and has not agreed to anything. Eric Osborne's own site is the real front door: **<https://ericsosborne.com/>**. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. One word from Eric Osborne keeps it or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 
 <img src="banner/banner.svg" alt="Eric-Osborne, procedures, the public copy: a road of six numbered stops in indigo, lit one at a time." width="100%">
 
@@ -10,7 +10,7 @@
 ![Changed](https://img.shields.io/badge/Changed-2026--12--23-322a94?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
-Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before he was asked. One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher.
+Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before Eric Osborne was asked. One word from Eric Osborne changes it, hands it over or closes it. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. Nothing here speaks for Eric Osborne, for any church or for any publisher.
 
 A **procedure** says how an approved thing is done, step by step, so a person or their helper can do it without the
 author in the room. This repository holds only the procedures an owner has chosen to show visitors, copied here by a
